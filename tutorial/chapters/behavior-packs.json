@@ -1,0 +1,40 @@
+{
+  "id": "behavior-packs",
+  "title": "Behavior Packs",
+  "minutes": 4,
+  "level": "intermedio",
+  "summary": "Los behavior packs cambian las reglas del mundo y se asocian desde el panel con verificación de dependencias.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "Un behavior pack cambia el comportamiento del juego: qué suelta cada criatura, qué recetas existen, cómo se comportan los mobs o qué mecánicas nuevas aparecen. Es el componente con más poder y también el que más puede romper si es incompatible."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Importa el .mcpack o .mcaddon desde el Content Manager.",
+        "Instálalo: queda en la carpeta behavior_packs del servidor.",
+        "Asócialo al mundo que quieras; el panel edita la configuración interna del mundo (world_behavior_packs.json).",
+        "Reactiva el mundo para que las reglas nuevas se apliquen.",
+        "Entra primero al mundo de pruebas y comprueba que todo funciona."
+      ]
+    },
+    {
+      "type": "text",
+      "body": "El panel comprueba las dependencias: si el pack necesita otro pack base, lo marca en amarillo hasta que importes lo que falta; si es incompatible con tu versión del juego, lo marca en rojo."
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "Un behavior pack mal hecho puede impedir que el mundo cargue. Si tras asociarlo el mundo no arranca, desasocia el pack o usa el Safe Mode del capítulo 27."
+    },
+    {
+      "type": "text",
+      "body": "Piensa en un behavior pack como un conjunto de reglas nuevas que se pone encima del mundo. Por ejemplo, hay packs que hacen que los zombies suelten objetos nuevos, que añaden recetas de cocina o que cambian cómo crecen los cultivos. Cuanto más grande es el cambio, más importante es probarlo antes en el mundo de pruebas: un pack ambicioso puede chocar con otro que ya tienes asociado, y el resultado puede ser un mundo que no carga o criaturas que se comportan de forma extraña."
+    },
+    {
+      "type": "tip",
+      "body": "Asocia como máximo un behavior pack nuevo por sesión de prueba: así sabrás siempre quién causó el problema."
+    }
+  ]
+}

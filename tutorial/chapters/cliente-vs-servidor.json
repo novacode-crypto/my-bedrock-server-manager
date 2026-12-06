@@ -1,0 +1,39 @@
+{
+  "id": "cliente-vs-servidor",
+  "title": "Cliente y servidor: quién hace qué",
+  "minutes": 3,
+  "level": "basico",
+  "summary": "El cliente es el juego en tu dispositivo; el servidor guarda el mundo; el panel lo administra desde el navegador.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "El cliente es el juego instalado en cada dispositivo. El cliente dibuja los gráficos, reproduce el sonido y envía al servidor todo lo que haces: caminar, minar, construir. Dos niños con dos móviles son dos clientes distintos mirando el mismo mundo."
+    },
+    {
+      "type": "text",
+      "body": "El servidor es el árbitro y la memoria del mundo. Decide dónde está cada bloque y cada criatura, aplica las reglas y guarda el progreso en su carpeta worlds/. Los clientes se comunican con él por el puerto UDP 19132, el estándar de Bedrock."
+    },
+    {
+      "type": "table",
+      "head": ["Quién", "Qué hace", "Dónde vive"],
+      "rows": [
+        ["Cliente", "Dibuja gráficos y sonido, y recoge tus acciones", "En el móvil, tablet, consola o PC de cada jugador"],
+        ["Servidor", "Guarda el mundo, aplica reglas y coordina a todos", "En el PC servidor, puerto UDP 19132"],
+        ["Panel web", "Administra mundos, jugadores y copias de seguridad", "En el navegador, http://192.168.x.x:8788"]
+      ]
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "El servidor no dibuja nada. Por eso los shaders y las mejoras gráficas dependen del dispositivo de cada jugador y no del servidor. Lo veremos en detalle en el capítulo 25."
+    },
+    {
+      "type": "text",
+      "body": "Una buena forma de explicárselo a los niños: el cliente es como la tele de cada casa y el servidor es la cadena que emite el programa. Si apagas la tele, el programa sigue existiendo; si se para la cadena, nadie ve nada aunque las teles sigan encendidas. El panel, en esta comparación, sería el mando de control de la emisora."
+    },
+    {
+      "type": "tip",
+      "body": "Si el servidor se apaga, los clientes verán el mundo congelado o serán expulsados, pero nada se pierde: el progreso está guardado en el PC servidor."
+    }
+  ]
+}

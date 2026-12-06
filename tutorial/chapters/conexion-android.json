@@ -1,0 +1,41 @@
+{
+  "id": "conexion-android",
+  "title": "Conectar desde Android",
+  "minutes": 4,
+  "level": "basico",
+  "summary": "Conecta un móvil o tablet Android al servidor familiar en pocos pasos desde la pestaña Servidores del juego.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "Antes de empezar, comprueba tres cosas: el PC servidor encendido, el mundo activo en el panel y el Android conectado a la misma Wi-Fi de casa."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Instala Minecraft desde Google Play e inicia sesión con la cuenta Microsoft del jugador.",
+        "Abre el juego y pulsa Jugar.",
+        "Ve a la pestaña Servidores, junto a Amigos y Mundos.",
+        "Baja al final de la lista y pulsa Añadir servidor.",
+        "Rellena los tres campos: nombre, por ejemplo Casa; dirección del servidor, la IP del PC como 192.168.x.x; y puerto, 19132. Guarda.",
+        "Pulsa sobre el servidor añadido para entrar. Si el allowlist está activo, pide antes al administrador que añada el gamertag (capítulo 14)."
+      ]
+    },
+    {
+      "type": "text",
+      "body": "Desde el propio Android también puedes administrar el servidor: abre el navegador y entra en http://192.168.x.x:8788. Verás el estado del servidor, los jugadores conectados, la consola en vivo y los backups, todo adaptado a la pantalla del móvil."
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "No hace falta activar ajustes de juego en red ni permisos especiales del sistema: la pestaña Servidores es un navegador de servidores externos, no un mundo local compartido. Si falla la conexión, revisa el capítulo 30."
+    },
+    {
+      "type": "text",
+      "body": "Los niños suelen aprender este proceso en un minuto: Jugar, Servidores, Añadir servidor, y los tres datos. Anota en la nevera o en una nota compartida del móvil el nombre, la IP y el puerto, para que cualquiera pueda configurar su dispositivo sin tener que llamarte cada vez."
+    },
+    {
+      "type": "tip",
+      "body": "Si el móvil se queda con la pantalla apagada mucho tiempo, la sesión puede caerse; es normal. Vuelve a entrar y seguirás en el mismo punto del mundo."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "primer-mundo",
+  "title": "Tu primer mundo en el panel",
+  "minutes": 5,
+  "level": "intermedio",
+  "summary": "Crea tu primer mundo con el asistente de cuatro pasos: Información, Gameplay, Generación y Contenido.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "Entra al panel, abre la sección World Manager y pulsa Crear mundo. El asistente tiene cuatro pasos y en cada uno verás opciones con explicación sencilla."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Paso 1, Información: escribe el nombre, por ejemplo Mundo Familiar, y una descripción corta para reconocerlo.",
+        "Paso 2, Gameplay: elige el modo Survival para jugar con recursos y vida, Creative para construir sin límites o Adventure para mapas con reglas; y la dificultad: pacífico, fácil, normal o difícil. Aquí también decides si los cheats (comandos) están activados.",
+        "Paso 3, Generación: puedes dejar la seed vacía para un mundo aleatorio o escribir una seed concreta para repetir un terreno.",
+        "Paso 4, Contenido: asocia behavior packs y resource packs si ya los tienes importados; también puedes dejarlo vacío y añadirlos después.",
+        "Pulsa Crear: puedes activar el mundo en ese momento o guardarlo como borrador para más tarde."
+      ]
+    },
+    {
+      "type": "text",
+      "body": "Al activarlo, el servidor genera el mundo real y lo guarda en la carpeta worlds/. Solo puede haber un mundo activo a la vez; cambiar de mundo es un proceso seguro que hace copia, detiene el servidor, cambia y comprueba la salud al arrancar."
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "En Bedrock, el modo y la dificultad se fijan al crear el mundo. Algunos cambios de modo solo aplican a mundos nuevos: en un mundo ya creado se ajustan en caliente con comandos como /difficulty, y el panel te avisa de qué se puede cambiar y qué no."
+    },
+    {
+      "type": "tip",
+      "body": "Si no subes una imagen, el panel genera una miniatura automática a partir del nombre y la seed; más adelante puedes subir una captura hecha desde el juego."
+    }
+  ]
+}

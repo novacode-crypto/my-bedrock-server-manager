@@ -1,0 +1,42 @@
+{
+  "id": "conexion-pc",
+  "title": "Conectar desde otro PC con Windows",
+  "minutes": 4,
+  "level": "basico",
+  "summary": "Conecta otro PC con Windows al servidor familiar usando Minecraft para Windows de la Microsoft Store.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "Un segundo PC con Windows usa el mismo juego que los móviles: Minecraft para Windows, edición Bedrock, instalado desde la Microsoft Store. La edición Java no sirve para este servidor."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Instala Minecraft para Windows desde la Microsoft Store e inicia sesión con la cuenta Microsoft del jugador.",
+        "Conecta el PC a la misma red que el PC servidor.",
+        "Abre el juego y pulsa Jugar.",
+        "Entra en la pestaña Servidores y pulsa Añadir servidor al final de la lista.",
+        "Nombre: Casa. Dirección: la IP del PC servidor, por ejemplo 192.168.x.x. Puerto: 19132. Guarda y entra.",
+        "Si juegas en el propio PC servidor, puedes usar la dirección 127.0.0.1 con el mismo puerto 19132.",
+        "Si la entrada falla, comprueba primero el panel y el estado del mundo antes de repetir el intento."
+      ]
+    },
+    {
+      "type": "text",
+      "body": "Desde ese PC, el panel queda todavía más cómodo: http://192.168.x.x:8788 en el navegador, con pantalla grande para revisar mundos, backups y contenido mientras otros juegan."
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "Evita jugar y administrar al mismo tiempo en el PC servidor durante partidas largas: ese equipo ya tiene trabajo suficiente manteniendo el mundo para todos."
+    },
+    {
+      "type": "text",
+      "body": "En Windows el juego y el panel conviven bien: puedes tener Minecraft abierto en una ventana y el panel en el navegador en otra, lo que resulta cómodo para quien hace de administrador mientras juega. Recuerda que el juego de PC se actualiza desde la Microsoft Store igual que en los móviles, así que la comprobación de versión del capítulo 07 también aplica aquí."
+    },
+    {
+      "type": "tip",
+      "body": "Si el PC servidor es el único con pantalla grande, es el mejor sitio para revisar el diagnóstico tras cada cambio importante."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "actualizaciones",
+  "title": "Actualizaciones sin sustos",
+  "minutes": 4,
+  "level": "avanzado",
+  "summary": "Actualiza el servidor desde el panel con backup Before Update automático o, sin Internet, subiendo el zip oficial a mano.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "Las actualizaciones del servidor se hacen desde Configuración → Actualizaciones y solo las ve el SuperAdmin. El panel detecta la versión instalada, consulta la oficial y muestra el camino con claridad: Actual → Nueva, por ejemplo de 1.26.66.1 a la estable que toque."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Abre Configuración → Actualizaciones como SuperAdmin y pulsa Buscar actualización.",
+        "Si hay versión nueva, revisa el aviso: el panel muestra la versión actual y la nueva.",
+        "Confirma: se crea automáticamente un backup con la etiqueta Before Update.",
+        "El servidor se detiene de forma limpia y se extrae la versión nueva conservando lo protegido: mundos, server.properties, permissions.json y allowlist.json.",
+        "El panel valida la instalación, reinicia y lanza el health check.",
+        "Comprueba el resultado y avisa a la familia de que actualice sus juegos."
+      ]
+    },
+    {
+      "type": "text",
+      "body": "Si no tienes Internet en el momento de actualizar, hay alternativa offline: descarga el zip oficial desde la página de Mojang en cualquier otro equipo, cópialo al PC servidor y súbelo a mano desde el panel; el proceso siguiente es idéntico."
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "Después de actualizar el servidor, actualiza también los clientes: las tiendas lo hacen solas, pero conviene comprobarlo. Un servidor nuevo con clientes viejos puede dar errores de conexión."
+    },
+    {
+      "type": "text",
+      "body": "Las actualizaciones grandes de Bedrock a veces traen cambios de formato en los mundos o en los packs. Por eso el orden importa: primero el backup Before Update, después el servidor y al final los clientes. Si algo raro aparece tras actualizar, el Safe Mode del capítulo 27 y el mundo de pruebas son tus mejores herramientas para volver a tierra firme."
+    },
+    {
+      "type": "tip",
+      "body": "Actualiza en un momento sin partidas activas: el proceso detiene el servidor, aunque sea brevemente."
+    }
+  ]
+}

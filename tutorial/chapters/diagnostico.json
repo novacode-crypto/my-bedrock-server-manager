@@ -1,0 +1,49 @@
+{
+  "id": "diagnostico",
+  "title": "Diagnóstico y Health Score",
+  "minutes": 4,
+  "level": "intermedio",
+  "summary": "El Health Score resume la salud del servidor en puntos ponderados y explicables, comprobación a comprobación.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "El Health Score es una nota sobre el estado del servidor. No es una caja negra: cada punto se puede explicar, porque se calcula sumando comprobaciones ponderadas y cada una muestra su propio resultado."
+    },
+    {
+      "type": "text",
+      "body": "El panel revisa, entre otras categorías: si el proceso del servidor está vivo y estable, si los puertos responden (el UDP 19132 para el juego y el 8788 para el panel), si los archivos del mundo están completos con su level.dat, el estado de los backups y su verificación, la compatibilidad del contenido instalado y el consumo real de CPU y RAM del proceso."
+    },
+    {
+      "type": "table",
+      "head": ["Categoría", "Qué comprueba", "Si falla"],
+      "rows": [
+        ["Proceso", "El servidor está arrancado y responde", "Reiniciar o revisar los logs"],
+        ["Puertos", "El 19132 UDP y el panel 8788 responden", "Revisar firewall o configuración"],
+        ["Mundo", "Los archivos del nivel están completos", "Restaurar el último backup"],
+        ["Backups", "Existen, son válidos y están verificados", "Crear uno nuevo"],
+        ["Contenido", "Los packs son compatibles y sin dependencias rotas", "Desactivar el problemático"]
+      ]
+    },
+    {
+      "type": "text",
+      "body": "Si un dato no se puede medir en tu equipo, el panel muestra n/d en lugar de inventar un número. Prefiere decir la verdad incompleta a una mentira bonita."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Abre Diagnóstico en el panel.",
+        "Lee la puntuación global y abre cada comprobación fallida.",
+        "Aplica la solución sugerida, una a una.",
+        "Vuelve a lanzar el diagnóstico y confirma que la nota sube."
+      ]
+    },
+    {
+      "type": "text",
+      "body": "Con la puntuación delante, la conversación en casa cambia: en vez de decir que el servidor va mal, puedes señalar la comprobación concreta que falla y arreglarla."
+    },
+    {
+      "type": "tip",
+      "body": "Revisa el Health Score después de cada cambio importante: activar un mundo, instalar un pack o actualizar. Es el termómetro más honesto del servidor."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "que-es-minecraft-bedrock",
+  "title": "¿Qué es Minecraft Bedrock?",
+  "minutes": 3,
+  "level": "basico",
+  "summary": "Minecraft Bedrock es la edición de Minecraft que funciona en Windows, móviles y consolas, y la que usa el servidor familiar de este producto.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "Minecraft es un juego de bloques donde se construye, se explora y se sobrevive. Existen dos ediciones principales: Java, la clásica de PC, y Bedrock, la que funciona en Windows, Android, iPhone, iPad y consolas. Este tutorial trata solo de la edición Bedrock, porque es la que permite que toda la familia juegue junta desde dispositivos distintos."
+    },
+    {
+      "type": "text",
+      "body": "La gran ventaja de Bedrock es el juego cruzado: un niño con un móvil Android, una madre con un iPhone y un padre con un PC con Windows pueden entrar al mismo mundo al mismo tiempo, cada uno desde su pantalla."
+    },
+    {
+      "type": "text",
+      "body": "Nuestro producto, Minecraft Bedrock Server Manager V2, instala en un PC de casa el Bedrock Dedicated Server, el software oficial de Mojang para alojar mundos. El mundo vive en el PC servidor y cada jugador se conecta desde su dispositivo a través de la Wi-Fi de casa, sin abrir nada a Internet."
+    },
+    {
+      "type": "table",
+      "head": ["Edición", "Dónde funciona", "Uso en este tutorial"],
+      "rows": [
+        ["Bedrock", "Windows, Android, iOS y consolas", "Es la que usa el servidor familiar"],
+        ["Java", "Solo PC con Windows, macOS o Linux", "No es compatible con este servidor"]
+      ]
+    },
+    {
+      "type": "text",
+      "body": "Para que os hagáis una idea: si Java es la edición favorita de los jugadores técnicos con ordenadores potentes, Bedrock es la edición de los salones y los sofás, pensada para jugar en familia entre teléfonos, tablets, consolas y PCs."
+    },
+    {
+      "type": "tip",
+      "body": "Si alguien de casa ya juega Minecraft en el móvil o en una consola, casi seguro que ya tiene la edición Bedrock y puede entrar al servidor familiar sin comprar nada más."
+    }
+  ]
+}

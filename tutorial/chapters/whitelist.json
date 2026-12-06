@@ -1,0 +1,44 @@
+{
+  "id": "whitelist",
+  "title": "La lista de invitados (allowlist)",
+  "minutes": 4,
+  "level": "intermedio",
+  "summary": "La allowlist decide quién puede entrar; se añade por gamertag en el panel y el servidor aprende el xuid en la primera conexión.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "El servidor viene configurado con allow-list=true: solo entra quien está en la lista de invitados, guardada en el archivo allowlist.json. Es la mejor barrera de entrada para un servidor familiar."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "En el panel, entra en la sección de jugadores y abre la allowlist.",
+        "Pulsa Añadir y escribe el gamertag exacto del jugador, su nombre público de Xbox.",
+        "Guarda: la entrada queda en allowlist.json y el servidor la aplica al momento.",
+        "Pide al jugador que entre una primera vez: al conectar, el servidor captura su xuid, el identificador único de Xbox, y lo asocia a la entrada.",
+        "Desde ese momento, la comprobación es doble: el nombre y el xuid deben coincidir."
+      ]
+    },
+    {
+      "type": "text",
+      "body": "Además de la allowlist existe el archivo permissions.json con los operadores (ops): jugadores con permisos extra dentro del juego, como usar comandos. El panel lo gestiona para que no tengas que editar nada a mano."
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "Escribe el gamertag tal cual, con sus mayúsculas, minúsculas y espacios exactos. Un error de una letra y el jugador se quedará fuera aunque creas que ya lo añadiste."
+    },
+    {
+      "type": "text",
+      "body": "Quitar a alguien de la allowlist equivale a bloquearlo: Bedrock no tiene lista de baneos propia, así que el panel la implementa expulsando al jugador cada vez que intenta reconectar y dejándolo fuera de la lista de invitados."
+    },
+    {
+      "type": "text",
+      "body": "Revisa la lista de invitados de vez en cuando y quita las entradas que ya no se usan: una lista corta y correcta es más segura que una larga y olvidada."
+    },
+    {
+      "type": "tip",
+      "body": "Añade primero a la familia, prueba con cada dispositivo y solo después invita a amigos, con el gamertag confirmado por escrito."
+    }
+  ]
+}

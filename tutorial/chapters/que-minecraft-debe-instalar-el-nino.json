@@ -1,0 +1,39 @@
+{
+  "id": "que-minecraft-debe-instalar-el-nino",
+  "title": "Qué Minecraft debe instalar cada jugador",
+  "minutes": 4,
+  "level": "basico",
+  "summary": "Cada jugador necesita el juego oficial Bedrock de su tienda de aplicaciones y una cuenta Microsoft gratuita.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "Para entrar al servidor, cada jugador necesita dos cosas: el juego Minecraft en su edición Bedrock instalado oficialmente en su dispositivo, y una cuenta Microsoft gratuita con la que inicie sesión al abrir el juego. La cuenta es obligatoria para cualquier partida multijugador y es la que da el gamertag de Xbox con el que el servidor reconoce a cada persona."
+    },
+    {
+      "type": "table",
+      "head": ["Dispositivo", "Dónde se instala", "Coste"],
+      "rows": [
+        ["Windows 10 u 11", "Microsoft Store o app de Xbox", "De pago, una vez por cuenta Microsoft"],
+        ["Android", "Google Play", "De pago"],
+        ["iPhone o iPad", "App Store", "De pago"]
+      ]
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "Nunca instales APKs piratas, clientes modificados ni Minecraft descargado de tiendas no oficiales. Esos archivos suelen traer malware, pueden provocar el baneo de la cuenta de Xbox Live y, además, no completan la autenticación de Microsoft, así que los servidores con validación como el nuestro los rechazan de forma automática. Solo valen las tiendas oficiales: Microsoft Store en Windows, Google Play en Android y App Store en iPhone."
+    },
+    {
+      "type": "text",
+      "body": "Si varios miembros de la familia comparten un mismo PC, cada uno puede usar su propia sesión de Windows para tener su partida y su gamertag. En los móviles, cada dispositivo suele llevar la cuenta de su dueño."
+    },
+    {
+      "type": "text",
+      "body": "Un detalle que evita discusiones: la licencia del juego no se comparte entre tiendas. Si lo compraste en Google Play y luego queréis jugar en un iPhone, hay que comprarlo también en la App Store. La cuenta Microsoft, en cambio, es la misma en todas partes."
+    },
+    {
+      "type": "tip",
+      "body": "Crea la cuenta Microsoft con un adulto y revisa antes del primer inicio de sesión los ajustes de seguridad familiar y de multijugador que prefieras."
+    }
+  ]
+}

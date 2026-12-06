@@ -1,0 +1,50 @@
+{
+  "id": "backups",
+  "title": "Backups: tu red de seguridad",
+  "minutes": 5,
+  "level": "intermedio",
+  "summary": "Los backups guardan cada mundo en backups/ con etiquetas claras, retención de 10 por mundo y verificación CRC.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "Un backup es un zip con todo el mundo, guardado en la carpeta backups/ junto a un índice (index.json) que lista fecha, mundo, tamaño y etiqueta. Cada entrada del zip se verifica con CRC32 y se comprueba que el nivel tenga su level.dat: si algo falla, la copia no se acepta como válida."
+    },
+    {
+      "type": "table",
+      "head": ["Etiqueta", "Cuándo se crea", "Se borra sola"],
+      "rows": [
+        ["Manual", "Cuando tú pulsas el botón de crear backup", "Sí, según la retención"],
+        ["Automatic", "Backups programados o del sistema", "Sí, según la retención"],
+        ["Before Update", "Justo antes de actualizar el servidor", "No, se conserva"],
+        ["Before Content Change", "Antes de instalar o quitar packs", "Sí, según la retención"],
+        ["Recovery", "Antes de cada restauración", "No, se conserva"]
+      ]
+    },
+    {
+      "type": "text",
+      "body": "La retención por defecto guarda 10 backups por mundo: al llegar al límite, los más antiguos rotan, salvo las etiquetas Before Update y Recovery, que nunca se borran automáticamente."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Abre la sección Backups del panel.",
+        "Pulsa Crear backup y elige el mundo.",
+        "Elige el modo: en caliente (rápido, con el servidor encendido) o consistente (el panel hace una parada breve para copiar con garantías).",
+        "Espera la verificación y comprueba que la copia aparece con estado correcto en la lista."
+      ]
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "Un backup en caliente, con el servidor encendido, tiene un pequeño riesgo de copiar el mundo a mitad de un guardado. Para copias importantes, usa el modo consistente con parada breve."
+    },
+    {
+      "type": "text",
+      "body": "El índice backups/index.json guarda el historial completo, así que puedes saber siempre qué copia tienes, de qué día y con qué etiqueta."
+    },
+    {
+      "type": "tip",
+      "body": "Haz un backup Manual antes de cualquier experimento: instalar un pack raro, probar comandos masivos o invitar a mucha gente nueva."
+    }
+  ]
+}

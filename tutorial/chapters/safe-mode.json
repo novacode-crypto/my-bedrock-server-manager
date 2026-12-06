@@ -1,0 +1,42 @@
+{
+  "id": "safe-mode",
+  "title": "Safe Mode: recuperación segura",
+  "minutes": 5,
+  "level": "avanzado",
+  "summary": "Safe Mode guía la recuperación cuando algo falla: diagnóstico, desactivar contenido, restaurar y reponer el servicio.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "Si el servidor no arranca o el mundo se comporta mal, Safe Mode es el camino ordenado de vuelta a la normalidad. Nada se hace a ciegas y nada se pierde sin confirmación."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Detecta el fallo: el panel avisa si el servidor se cayó o si el mundo no carga.",
+        "Detén el servidor por completo desde el panel.",
+        "Abre el diagnóstico y lee qué comprobaciones fallan (capítulo 29).",
+        "Desactiva el contenido sospechoso: packs asociados recientemente o dependencias en amarillo; el panel pide confirmación para cada desactivación.",
+        "Si el problema sigue, restaura el último estado bueno: el panel propone el backup y siempre pide confirmación explícita antes de aplicar.",
+        "Reinicia el servidor y comprueba la salud con el Health Score.",
+        "Deja una nota en el cuaderno de casa sobre qué falló y qué se hizo, para la próxima vez."
+      ]
+    },
+    {
+      "type": "text",
+      "body": "Para los reinicios existe además un auto-recovery con límite: hasta 3 intentos controlados con 30 segundos de espera entre ellos. Nunca entra en bucle infinito: si se agota, deja el servidor detenido, muestra el diagnóstico y notifica el problema."
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "No apagues el PC servidor a lo bruto durante un fallo. Usa stop-server.bat o el botón del panel: un apagado limpio protege los archivos del mundo."
+    },
+    {
+      "type": "text",
+      "body": "Safe Mode no es un botón mágico: es un guion. Cada paso tiene su pregunta y su confirmación, y eso es precisamente lo que lo hace seguro. Un adulto puede seguirlo con calma incluso la primera vez que lo necesita."
+    },
+    {
+      "type": "tip",
+      "body": "Los registros de logs/ (panel, bds y crashes) cuentan la historia del fallo; el diagnóstico te los resume por ti."
+    }
+  ]
+}

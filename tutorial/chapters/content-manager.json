@@ -1,0 +1,45 @@
+{
+  "id": "content-manager",
+  "title": "El Content Manager",
+  "minutes": 4,
+  "level": "intermedio",
+  "summary": "El Content Manager importa, instala y asocia packs, y muestra su compatibilidad con colores.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "La biblioteca de contenido vive en la carpeta content/, con subcarpetas para addons, behavior-packs, resource-packs, skins y shaders, además de la información técnica de cada pack (manifests y metadata)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Abre el Content Manager y pulsa Importar.",
+        "Selecciona el archivo .mcaddon o .mcpack que descargaste de una fuente de confianza.",
+        "El panel lee su manifest: nombre, UUID, versión, módulos y dependencias.",
+        "Pulsa Instalar: el pack se copia a la carpeta correspondiente del servidor.",
+        "Para usarlo en un mundo, asócialo desde el propio gestor; el panel ajusta la configuración interna del mundo.",
+        "Aplica el cambio y prueba el mundo para comprobar el resultado."
+      ]
+    },
+    {
+      "type": "text",
+      "body": "Cada pack muestra su compatibilidad con un color: verde si es compatible, amarillo si le falta una dependencia, naranja si es desconocida y rojo si es incompatible. Antes de asociar un pack amarillo o rojo, revisa sus dependencias con calma."
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "Los archivos .jar son de la edición Java y no se soportan aquí. Si un pack viene en .jar, no es para este servidor: búscalo en versión Bedrock."
+    },
+    {
+      "type": "text",
+      "body": "Antes de instalar o quitar contenido, el panel crea un backup automático con la etiqueta Before Content Change, así que cualquier fallo tiene vuelta atrás."
+    },
+    {
+      "type": "text",
+      "body": "Con el tiempo la biblioteca crece y es normal tener packs que ya nadie usa. El gestor permite quitarlos, y al hacerlo el panel vuelve a crear su copia de seguridad Before Content Change. Revisa la lista cada pocos meses y elimina lo que nadie usa: menos contenido, menos problemas."
+    },
+    {
+      "type": "tip",
+      "body": "Importa primero, instala después y asocia al final: si el paso del manifest muestra avisos, mejor no continuar hasta aclararlos."
+    }
+  ]
+}

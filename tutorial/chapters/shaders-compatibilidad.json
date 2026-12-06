@@ -1,0 +1,40 @@
+{
+  "id": "shaders-compatibilidad",
+  "title": "Shaders y compatibilidad real",
+  "minutes": 4,
+  "level": "avanzado",
+  "summary": "El servidor no renderiza gráficos: la compatibilidad real de un shader depende del dispositivo y la versión de cada jugador.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "Un shader promete agua realista, sombras y luces. Pero hay una verdad incómoda: el servidor no dibuja ni un píxel. Todo el renderizado ocurre en el dispositivo de cada jugador."
+    },
+    {
+      "type": "text",
+      "body": "Por eso la compatibilidad real de un shader depende del dispositivo (móvil, PC o consola), de la plataforma y de la versión del juego de cada cliente. El servidor, en el mejor caso, distribuye el pack como si fuera un resource pack más."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Importa el shader en el Content Manager y observa el estado de compatibilidad.",
+        "No lo asocies todavía al mundo principal: crea o usa el mundo de pruebas.",
+        "Asócialo al mundo de pruebas y entra desde los dispositivos reales de la familia.",
+        "Comprueba en cada dispositivo si carga, si va fluido y si los gráficos se ven correctos.",
+        "Solo si todos los dispositivos lo soportan, plantéate asociarlo al mundo principal."
+      ]
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "Este producto no puede garantizar que un shader funcione: la compatibilidad real depende del pipeline gráfico de cada plataforma y muchas consolas y móviles no admiten shaders personalizados en absoluto."
+    },
+    {
+      "type": "text",
+      "body": "Tampoco esperes estabilidad eterna: un shader que funciona hoy puede dejar de funcionar tras una actualización del juego, porque los pipelines gráficos cambian con las versiones. Si el shader es importante para alguien de casa, compruébalo de nuevo en el mundo de pruebas después de cada actualización."
+    },
+    {
+      "type": "tip",
+      "body": "Si la mitad de la familia juega en móvil, un shader pesado dividirá la experiencia: algunos verán cine y otros un juego entrecortado. Mejor un pack de texturas bonito y ligero."
+    }
+  ]
+}

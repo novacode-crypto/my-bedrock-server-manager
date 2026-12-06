@@ -1,0 +1,40 @@
+{
+  "id": "mundo-pruebas",
+  "title": "El mundo de pruebas",
+  "minutes": 3,
+  "level": "intermedio",
+  "summary": "Clona tu mundo en un Mundo Pruebas y ensaya ahí cualquier cambio antes de tocar el original.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "Regla de oro de un servidor familiar: nada se instala directamente en el Mundo Familiar. Antes, se clona a un mundo de pruebas y se ensaya con calma."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "En World Manager, pulsa Clonar sobre el mundo principal y nombra la copia Mundo Pruebas.",
+        "Activa el Mundo Pruebas; el principal queda guardado y sin tocar.",
+        "Instala y asocia ahí el pack, el shader o el ajuste que quieras probar.",
+        "Entra con un par de dispositivos y comprueba que carga, que va fluido y que no rompe nada.",
+        "Si todo va bien, repite la instalación en el mundo original; si algo falla, el original nunca estuvo en peligro."
+      ]
+    },
+    {
+      "type": "text",
+      "body": "El coste son cinco minutos; el ahorro puede ser una tarde entera restaurando backups. Y como el clon es exacto, lo que pasa en pruebas es casi seguro lo que pasará en el original."
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "El mundo de pruebas es un mundo normal, no un recinto de seguridad mágica: también consume espacio y backups. Limpia los clones antiguos cuando dejen de servir, con su confirmación correspondiente."
+    },
+    {
+      "type": "text",
+      "body": "El clonado copia el mundo completo: construcciones, cofres y ajustes. Lo que no copia es el historial de backups del original, porque el Mundo Pruebas empieza su propia vida como mundo independiente. Trátalo como un laboratorio: sirve para romper cosas sin miedo, y cuando deja de ser útil, se borra y se vuelve a clonar desde el original."
+    },
+    {
+      "type": "tip",
+      "body": "Después de cada actualización del servidor, pasa el mundo de pruebas antes que a la familia: detecta packs que dejaron de funcionar."
+    }
+  ]
+}

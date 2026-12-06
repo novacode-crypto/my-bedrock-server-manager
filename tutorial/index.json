@@ -1,0 +1,274 @@
+{
+  "version": "2.0.0",
+  "groups": [
+    {
+      "id": "fundamentos",
+      "title": "Fundamentos",
+      "chapters": [
+        "que-es-minecraft-bedrock",
+        "que-es-un-servidor",
+        "cliente-vs-servidor",
+        "como-funciona-red-lan",
+        "que-minecraft-debe-instalar-el-nino",
+        "como-obtener-minecraft-oficial",
+        "comprobar-version",
+        "compatibilidad-cliente-servidor"
+      ]
+    },
+    {
+      "id": "primeros-pasos",
+      "title": "Instalación y conexión",
+      "chapters": [
+        "instalacion-inicial",
+        "primer-mundo",
+        "conexion-android",
+        "conexion-iphone",
+        "conexion-pc",
+        "whitelist"
+      ]
+    },
+    {
+      "id": "administracion",
+      "title": "Administración del servidor",
+      "chapters": [
+        "superadmin",
+        "miniadmin",
+        "players",
+        "world-manager",
+        "backups",
+        "restore",
+        "content-manager",
+        "addons",
+        "behavior-packs",
+        "resource-packs",
+        "shaders-compatibilidad",
+        "mundo-pruebas",
+        "safe-mode",
+        "descargar-server",
+        "actualizaciones",
+        "servidores-multiples",
+        "diagnostico",
+        "troubleshooting"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "que-es-minecraft-bedrock",
+      "file": "chapters/que-es-minecraft-bedrock.json",
+      "title": "¿Qué es Minecraft Bedrock?",
+      "minutes": 3,
+      "level": "basico"
+    },
+    {
+      "id": "que-es-un-servidor",
+      "file": "chapters/que-es-un-servidor.json",
+      "title": "¿Qué es un servidor?",
+      "minutes": 2,
+      "level": "basico"
+    },
+    {
+      "id": "cliente-vs-servidor",
+      "file": "chapters/cliente-vs-servidor.json",
+      "title": "Cliente y servidor: quién hace qué",
+      "minutes": 3,
+      "level": "basico"
+    },
+    {
+      "id": "como-funciona-red-lan",
+      "file": "chapters/como-funciona-red-lan.json",
+      "title": "Cómo funciona tu red doméstica (LAN)",
+      "minutes": 4,
+      "level": "basico"
+    },
+    {
+      "id": "que-minecraft-debe-instalar-el-nino",
+      "file": "chapters/que-minecraft-debe-instalar-el-nino.json",
+      "title": "Qué Minecraft debe instalar cada jugador",
+      "minutes": 4,
+      "level": "basico"
+    },
+    {
+      "id": "como-obtener-minecraft-oficial",
+      "file": "chapters/como-obtener-minecraft-oficial.json",
+      "title": "Cómo obtener Minecraft de fuentes oficiales",
+      "minutes": 4,
+      "level": "basico"
+    },
+    {
+      "id": "comprobar-version",
+      "file": "chapters/comprobar-version.json",
+      "title": "Cómo comprobar tu versión de Minecraft",
+      "minutes": 3,
+      "level": "basico"
+    },
+    {
+      "id": "compatibilidad-cliente-servidor",
+      "file": "chapters/compatibilidad-cliente-servidor.json",
+      "title": "Compatibilidad entre cliente y servidor",
+      "minutes": 4,
+      "level": "intermedio"
+    },
+    {
+      "id": "instalacion-inicial",
+      "file": "chapters/instalacion-inicial.json",
+      "title": "Instalación inicial paso a paso",
+      "minutes": 5,
+      "level": "intermedio"
+    },
+    {
+      "id": "primer-mundo",
+      "file": "chapters/primer-mundo.json",
+      "title": "Tu primer mundo en el panel",
+      "minutes": 5,
+      "level": "intermedio"
+    },
+    {
+      "id": "conexion-android",
+      "file": "chapters/conexion-android.json",
+      "title": "Conectar desde Android",
+      "minutes": 4,
+      "level": "basico"
+    },
+    {
+      "id": "conexion-iphone",
+      "file": "chapters/conexion-iphone.json",
+      "title": "Conectar desde iPhone",
+      "minutes": 4,
+      "level": "basico"
+    },
+    {
+      "id": "conexion-pc",
+      "file": "chapters/conexion-pc.json",
+      "title": "Conectar desde otro PC con Windows",
+      "minutes": 4,
+      "level": "basico"
+    },
+    {
+      "id": "whitelist",
+      "file": "chapters/whitelist.json",
+      "title": "La lista de invitados (allowlist)",
+      "minutes": 4,
+      "level": "intermedio"
+    },
+    {
+      "id": "superadmin",
+      "file": "chapters/superadmin.json",
+      "title": "El rol SuperAdmin",
+      "minutes": 4,
+      "level": "intermedio"
+    },
+    {
+      "id": "miniadmin",
+      "file": "chapters/miniadmin.json",
+      "title": "El rol MiniAdmin y sus permisos",
+      "minutes": 4,
+      "level": "intermedio"
+    },
+    {
+      "id": "players",
+      "file": "chapters/players.json",
+      "title": "Jugadores: online, expulsar y bloquear",
+      "minutes": 4,
+      "level": "intermedio"
+    },
+    {
+      "id": "world-manager",
+      "file": "chapters/world-manager.json",
+      "title": "El World Manager",
+      "minutes": 5,
+      "level": "intermedio"
+    },
+    {
+      "id": "backups",
+      "file": "chapters/backups.json",
+      "title": "Backups: tu red de seguridad",
+      "minutes": 5,
+      "level": "intermedio"
+    },
+    {
+      "id": "restore",
+      "file": "chapters/restore.json",
+      "title": "Restaurar un backup",
+      "minutes": 5,
+      "level": "intermedio"
+    },
+    {
+      "id": "content-manager",
+      "file": "chapters/content-manager.json",
+      "title": "El Content Manager",
+      "minutes": 4,
+      "level": "intermedio"
+    },
+    {
+      "id": "addons",
+      "file": "chapters/addons.json",
+      "title": "Add-ons: qué son",
+      "minutes": 3,
+      "level": "intermedio"
+    },
+    {
+      "id": "behavior-packs",
+      "file": "chapters/behavior-packs.json",
+      "title": "Behavior Packs",
+      "minutes": 4,
+      "level": "intermedio"
+    },
+    {
+      "id": "resource-packs",
+      "file": "chapters/resource-packs.json",
+      "title": "Resource Packs",
+      "minutes": 4,
+      "level": "intermedio"
+    },
+    {
+      "id": "shaders-compatibilidad",
+      "file": "chapters/shaders-compatibilidad.json",
+      "title": "Shaders y compatibilidad real",
+      "minutes": 4,
+      "level": "avanzado"
+    },
+    {
+      "id": "mundo-pruebas",
+      "file": "chapters/mundo-pruebas.json",
+      "title": "El mundo de pruebas",
+      "minutes": 3,
+      "level": "intermedio"
+    },
+    {
+      "id": "safe-mode",
+      "file": "chapters/safe-mode.json",
+      "title": "Safe Mode: recuperación segura",
+      "minutes": 5,
+      "level": "avanzado"
+    },
+    {
+      "id": "actualizaciones",
+      "file": "chapters/actualizaciones.json",
+      "title": "Actualizaciones sin sustos",
+      "minutes": 4,
+      "level": "avanzado"
+    },
+    {
+      "id": "diagnostico",
+      "file": "chapters/diagnostico.json",
+      "title": "Diagnóstico y Health Score",
+      "minutes": 4,
+      "level": "intermedio"
+    },
+    {
+      "id": "troubleshooting",
+      "file": "chapters/troubleshooting.json",
+      "title": "Problemas frecuentes y soluciones",
+      "minutes": 5,
+      "level": "intermedio"
+    },
+    {
+      "id": "servidores-multiples",
+      "file": "chapters/servidores-multiples.json",
+      "title": "Varios servidores (instancias) y qué cliente instalar",
+      "minutes": 5,
+      "level": "intermedio"
+    }
+  ]
+}

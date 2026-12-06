@@ -1,0 +1,50 @@
+{
+  "id": "miniadmin",
+  "title": "El rol MiniAdmin y sus permisos",
+  "minutes": 4,
+  "level": "intermedio",
+  "summary": "El MiniAdmin es una cuenta con permisos que se eligen uno a uno, pensada para ayudar sin dar el control total.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "Un MiniAdmin es una cuenta intermedia: el SuperAdmin crea el usuario y marca casilla a casilla qué puede hacer. Todo lo que no esté marcado, no existe para esa cuenta."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Entra al panel como SuperAdmin y abre la gestión de usuarios.",
+        "Crea una cuenta nueva y elige el rol MiniAdmin.",
+        "Marca sus permisos: por ejemplo, ver el estado, ver la consola, gestionar jugadores o consultar backups, sin poder restaurar ni actualizar.",
+        "Guarda y entrega las credenciales al ayudante.",
+        "Revisa de vez en cuando si los permisos siguen siendo adecuados."
+      ]
+    },
+    {
+      "type": "text",
+      "body": "En los comandos hay una regla extra: un MiniAdmin solo puede usar comandos de Bedrock aprobados explícitamente por el SuperAdmin, por ejemplo /say o /time set, jamás comandos del sistema operativo. El panel filtra todo lo que sale por la consola."
+    },
+    {
+      "type": "table",
+      "head": ["Permiso típico", "Qué permite"],
+      "rows": [
+        ["Ver estado y diagnóstico", "Consultar la salud del servidor sin cambiar nada"],
+        ["Consola de solo lectura", "Mirar qué pasa sin poder escribir"],
+        ["Gestionar jugadores", "Ver conectados y expulsar si hay conflicto"],
+        ["Backups de solo lectura", "Ver la lista y su verificación, sin restaurar"]
+      ]
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "Empieza con pocos permisos y ve ampliando según demuestre criterio. Retirar un permiso cuesta un clic; recuperar la confianza tras un desastre, no tanto."
+    },
+    {
+      "type": "text",
+      "body": "Los permisos del MiniAdmin solo afectan al panel y a los comandos de Bedrock aprobados: nunca tocan el sistema operativo ni los archivos del PC servidor. Incluso si alguien intenta escribir un comando no aprobado, el panel lo rechaza antes de que llegue al servidor."
+    },
+    {
+      "type": "tip",
+      "body": "Un adolescente responsable con permisos de jugador y consola de solo lectura es el mejor candidato a primer MiniAdmin."
+    }
+  ]
+}

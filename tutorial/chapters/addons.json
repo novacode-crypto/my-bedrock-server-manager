@@ -1,0 +1,41 @@
+{
+  "id": "addons",
+  "title": "Add-ons: qué son",
+  "minutes": 3,
+  "level": "intermedio",
+  "summary": "Un add-on modifica el juego con dos tipos de packs: de comportamiento y de recursos, y llega en archivos .mcaddon o .mcpack.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "Un add-on es un paquete que cambia cómo funciona o cómo se ve Minecraft sin modificar el juego en sí. Hay dos familias: behavior packs, que cambian reglas y comportamiento, y resource packs, que cambian el aspecto y el sonido."
+    },
+    {
+      "type": "table",
+      "head": ["Archivo", "Qué contiene", "Uso típico"],
+      "rows": [
+        [".mcpack", "Un solo pack", "Una colección de texturas o un pack de comportamiento concreto"],
+        [".mcaddon", "Varios packs juntos", "Un add-on completo con comportamiento y recursos"]
+      ]
+    },
+    {
+      "type": "text",
+      "body": "Por dentro son archivos zip con un manifest.json que declara el nombre, la versión, los módulos y las dependencias mediante UUID. El panel lee ese manifest para saber qué es cada pack y si es compatible con tu servidor."
+    },
+    {
+      "type": "text",
+      "body": "Los add-ons se instalan en el servidor y se asocian a cada mundo. Los jugadores no tienen que instalar nada en su móvil: al entrar, reciben automáticamente los recursos que el servidor comparte."
+    },
+    {
+      "type": "text",
+      "body": "Hay add-ons para todos los gustos: nuevas criaturas, mobiliario, minerales o mini-juegos. Para una familia, lo mejor es empezar por uno pequeño y conocido antes de montar una colección enorme."
+    },
+    {
+      "type": "text",
+      "body": "No confundas un add-on con un mod de la edición Java: los mods de Java no funcionan en Bedrock ni en este servidor. Los add-ons son la vía oficial de personalización de Bedrock, pensados por Mojang para que funcionen igual en móvil, PC y consola. Si una página habla de mods con archivos .jar, es contenido de Java y no tiene cabida aquí."
+    },
+    {
+      "type": "tip",
+      "body": "Descarga add-ons de sitios conocidos y guarda el archivo original: si el pack falla, podrás quitarlo y volver a importar la misma versión."
+    }
+  ]
+}

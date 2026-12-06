@@ -1,0 +1,45 @@
+{
+  "id": "restore",
+  "title": "Restaurar un backup",
+  "minutes": 5,
+  "level": "intermedio",
+  "summary": "Restaurar devuelve el mundo a un backup anterior y protege el estado actual con un backup Recovery automático.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "Restaurar un backup devuelve el mundo tal y como estaba en ese momento. El panel lo hace con un procedimiento fijo pensado para no perder nunca nada sin tu confirmación."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Abre Backups y localiza la copia por fecha, etiqueta y tamaño.",
+        "Pulsa Restaurar y lee la confirmación: te dice qué mundo se va a reemplazar.",
+        "Al confirmar, el servidor se detiene de forma limpia.",
+        "El panel crea automáticamente un backup del estado actual con la etiqueta Recovery (Recovery Pre-Restore).",
+        "Se extrae la copia elegida y se valida: CRC de cada entrada y presencia del level.dat.",
+        "El servidor arranca de nuevo y el panel comprueba la salud del mundo restaurado."
+      ]
+    },
+    {
+      "type": "text",
+      "body": "Ese backup Recovery Pre-Restore es tu archivo por si te arrepientes: el estado de hace un minuto queda guardado aunque hayas vuelto al de hace dos semanas."
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "Restaurar reemplaza el contenido actual del mundo: lo construido después de ese backup desaparecerá del mundo activo. Por eso el panel pide siempre confirmación explícita y nunca restaura sin preguntar."
+    },
+    {
+      "type": "text",
+      "body": "Las miniaturas del mundo no se ven afectadas por la restauración, así que seguirás reconociendo cada mundo por su imagen aunque su interior sea más antiguo."
+    },
+    {
+      "type": "text",
+      "body": "Si tienes dudas de qué copia es la correcta, ensaya primero en el Mundo Pruebas: actívalo, restaura ahí y comprueba con calma. El índice de backups muestra la fecha y la etiqueta de cada copia, lo que ayuda a elegir la de justo antes del desastre."
+    },
+    {
+      "type": "tip",
+      "body": "Después de restaurar, entra al mundo un minuto antes de avisar a la familia: confirma que todo está donde esperabas."
+    }
+  ]
+}

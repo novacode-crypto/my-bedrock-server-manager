@@ -1,0 +1,76 @@
+{
+  "id": "troubleshooting",
+  "title": "Problemas frecuentes y soluciones",
+  "minutes": 5,
+  "level": "intermedio",
+  "summary": "Los ocho problemas más comunes del servidor familiar, con su causa probable y su solución directa.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "Antes de tocar cualquier cosa, abre el Diagnóstico y el estado en el panel: la mitad de los sustos se resuelven con una mirada tranquila. Esta tabla reúne los problemas que casi todas las familias se encuentran alguna vez."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Problema",
+        "Causa probable",
+        "Solución"
+      ],
+      "rows": [
+        [
+          "Unable to connect to world al entrar",
+          "Servidor parado, IP o puerto mal escritos",
+          "Comprueba el estado en el panel, arranca con start-all.bat y revisa la IP y el puerto 19132"
+        ],
+        [
+          "El panel no abre y avisa de puerto ocupado",
+          "Otro programa usa el 8788",
+          "Cambia el puerto en Configuración → Configuración (config/panel.json) y reinicia el panel"
+        ],
+        [
+          "Un jugador no puede entrar",
+          "Su gamertag no está en la allowlist",
+          "Añade el gamertag exacto en el panel (capítulo 14)"
+        ],
+        [
+          "El mundo no carga tras instalar un add-on",
+          "Pack incompatible o con dependencia faltante",
+          "Desasocia el pack o desactívalo con Safe Mode; prueba antes en el mundo de pruebas"
+        ],
+        [
+          "El servidor se reinicia una y otra vez (crash loop)",
+          "Contenido roto o mundo dañado",
+          "Safe Mode: desactivar contenido y restaurar el último estado bueno con confirmación"
+        ],
+        [
+          "Va todo lento y a tirones",
+          "Poca RAM disponible (se recomiendan 4 GB)",
+          "Cierra programas del PC servidor, quita packs pesados y reduce jugadores simultáneos"
+        ],
+        [
+          "Nadie se conecta desde otros equipos",
+          "El firewall bloquea los puertos",
+          "Verifica las reglas Minecraft Bedrock BDS (UDP-In) y Panel Bedrock Server Manager (TCP-In) con \"Aplicar reglas\" en Configuración → Firewall. Y si usas simplewall u otro firewall externo: filtra APARTE de Windows Firewall, marca bedrock_server.exe y node.exe como permitidos en su lista."
+        ],
+        [
+          "Errores de versión tras actualizar el servidor",
+          "Cliente más antiguo que el servidor",
+          "Actualiza Minecraft desde la tienda de cada dispositivo (auto-update)"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "body": "Si el problema no está en la tabla, los registros de logs/ (panel, bds y crashes) y el diagnóstico detallado dan las pistas que faltan. Y recuerda: un backup reciente convierte casi cualquier desastre en un susto con final feliz."
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "Cuando algo falle, haz primero una foto mental de lo último que cambiaste: un pack nuevo, una actualización, un ajuste del router. Casi siempre la solución es volver atrás ese último paso."
+    },
+    {
+      "type": "tip",
+      "body": "Guarda este capítulo en los favoritos del navegador del PC servidor: en mitad de una tarde de juego no hay tiempo de buscar."
+    }
+  ]
+}

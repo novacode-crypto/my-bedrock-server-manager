@@ -1,0 +1,39 @@
+{
+  "id": "como-funciona-red-lan",
+  "title": "Cómo funciona tu red doméstica (LAN)",
+  "minutes": 4,
+  "level": "basico",
+  "summary": "Tu router reparte direcciones privadas como 192.168.x.x y servidor y jugadores deben estar en la misma Wi-Fi.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "En casa, el router da a cada dispositivo una dirección privada, parecida al número de una casa en una calle: por ejemplo 192.168.1.50 para el PC servidor y 192.168.1.23 para un móvil. Todas empiezan por 192.168 y solo tienen significado dentro de tu red, no en Internet."
+    },
+    {
+      "type": "text",
+      "body": "El panel del servidor se abre en el navegador con esa dirección más el puerto 8788, por ejemplo http://192.168.1.50:8788. El juego se conecta a la misma dirección por el puerto UDP 19132."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Conecta todos los dispositivos a la misma Wi-Fi de casa.",
+        "Averigua la IP del PC servidor: el propio panel la muestra, o abre el Símbolo del sistema en ese PC y ejecuta el comando ipconfig.",
+        "Apunta esa dirección: la usarás tanto para abrir el panel como para añadir el servidor en el juego.",
+        "Prueba primero el panel: si http://192.168.x.x:8788 abre la página, la red está bien."
+      ]
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "Este producto no abre puertos hacia Internet ni necesita reenvío de puertos en el router. Solo funciona dentro de la red doméstica: es una protección pensada para las familias, no un fallo que haya que arreglar."
+    },
+    {
+      "type": "text",
+      "body": "Las direcciones 192.168.x.x se llaman privadas porque las gestiona tu router y no se pueden alcanzar desde fuera de casa. Eso significa que un desconocido de Internet no puede ver tu servidor ni intentar entrar: para él, tu red simplemente no existe. La única gente que puede conectarse es quien esté en tu casa o conectado a tu Wi-Fi."
+    },
+    {
+      "type": "tip",
+      "body": "Si un invitado no consigue entrar, casi siempre está en la Wi-Fi de invitados del router o usando datos móviles. Conéctalo a la misma red que el PC servidor."
+    }
+  ]
+}

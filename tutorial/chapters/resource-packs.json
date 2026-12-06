@@ -1,0 +1,43 @@
+{
+  "id": "resource-packs",
+  "title": "Resource Packs",
+  "minutes": 4,
+  "level": "intermedio",
+  "summary": "Los resource packs cambian el aspecto y el sonido; el servidor los distribuye y el dispositivo de cada jugador los aplica.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "Un resource pack cambia cómo se ve y suena el mundo: texturas, sonidos y menús. No cambia las reglas del juego, solo su piel."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Importa el pack desde el Content Manager y comprueba que su compatibilidad está en verde.",
+        "Instálalo: se copia a la carpeta resource_packs del servidor.",
+        "Asócialo al mundo; el panel actualiza la configuración interna del mundo.",
+        "Los jugadores reciben el pack automáticamente al entrar y el juego lo aplica en su dispositivo."
+      ]
+    },
+    {
+      "type": "text",
+      "body": "El servidor comparte el pack, pero quien lo aplica es el dispositivo de cada jugador: por eso un pack pesado puede ir fluido en un PC y a tirones en un móvil antiguo."
+    },
+    {
+      "type": "text",
+      "body": "Si a un jugador le falla la descarga del pack al entrar, pídele borrar las descargas de packs antiguos en los ajustes de su juego y reintentar; con eso suele bastar."
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "Las skins no van en resource packs del servidor: son cosa del cliente y cada jugador elige la suya en su propio dispositivo. El servidor no distribuye skins."
+    },
+    {
+      "type": "text",
+      "body": "La primera vez que un jugador entra a un mundo con packs de recursos asociados, el juego muestra una pantalla de descarga: es el servidor enviando las texturas al dispositivo. Si alguien cancela esa descarga, entrará al mundo sin el pack y verá las texturas normales; el mundo funciona igual, solo que se ve distinto para esa persona."
+    },
+    {
+      "type": "tip",
+      "body": "Para fiestas temáticas como Halloween o Navidad, un resource pack ligero cambia la sensación del mundo sin afectar al rendimiento. Y si un pack nuevo no gusta a nadie, basta con desasociarlo del mundo para volver a la apariencia de siempre."
+    }
+  ]
+}

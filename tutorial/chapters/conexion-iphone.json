@@ -1,0 +1,41 @@
+{
+  "id": "conexion-iphone",
+  "title": "Conectar desde iPhone",
+  "minutes": 4,
+  "level": "basico",
+  "summary": "Conecta iPhone o iPad al servidor familiar desde la pestaña Servidores del juego oficial de la App Store.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "En iOS el proceso es idéntico al de Android: lo que cambia es la tienda de donde instalaste el juego (la App Store) y el aviso de permiso de red local que puede aparecer la primera vez."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Instala Minecraft desde la App Store e inicia sesión con la cuenta Microsoft del jugador.",
+        "Conecta el iPhone o iPad a la misma Wi-Fi que el PC servidor.",
+        "Abre el juego y pulsa Jugar.",
+        "Abre la pestaña Servidores y baja hasta Añadir servidor.",
+        "Escribe el nombre (por ejemplo Casa), la dirección del servidor (la IP del PC, como 192.168.x.x) y el puerto 19132. Guarda.",
+        "Toca el servidor para entrar; recuerda el allowlist del capítulo 14 si el servidor solo admite invitados."
+      ]
+    },
+    {
+      "type": "text",
+      "body": "El panel se administra igual desde el iPhone: navegador, http://192.168.x.x:8788, y desde ahí ves jugadores, consola y backups. Es muy útil para los padres: pueden expulsar a alguien o comprobar el estado sin acercarse al PC."
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "Si iOS avisa de que la app quiere buscar dispositivos en la red local, acéptalo: sin ese permiso el juego no puede descubrir ni alcanzar servidores de la red doméstica."
+    },
+    {
+      "type": "text",
+      "body": "Con los iPad pasa lo mismo que con el iPhone: misma App Store, misma cuenta Microsoft y mismos tres datos al añadir el servidor. Si en casa hay varios dispositivos con cuentas distintas, cada uno tendrá su gamertag, y el panel los mostrará como jugadores diferentes dentro del mismo mundo."
+    },
+    {
+      "type": "tip",
+      "body": "Los packs de recursos que el servidor comparte se descargan solos la primera vez que entras; ten un poco de paciencia en esa primera sesión."
+    }
+  ]
+}

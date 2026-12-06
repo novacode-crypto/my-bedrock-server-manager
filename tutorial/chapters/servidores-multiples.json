@@ -1,0 +1,112 @@
+{
+  "id": "servidores-multiples",
+  "title": "Varios servidores (instancias) y qué cliente instalar",
+  "minutes": 5,
+  "level": "intermedio",
+  "summary": "El panel puede crear y conservar varios servidores completos con versiones distintas (uno activo a la vez). Cada versión de servidor exige en el celular exactamente la misma versión de cliente.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "Una instancia es un servidor completo en su propia carpeta: tiene su versión de Bedrock Dedicated Server, su propio mundo, su propio puerto y sus propios jugadores autorizados. La instancia Principal es la carpeta server/ de siempre; las demás viven en servers/ y se crean desde el Dashboard (botón '+ Nueva instancia') o desde la sección Descargar servidor ('Crear instancia nueva con esta versión'). En el diálogo de nueva instancia eliges canal (Estables o Previews beta) y versión de una lista desplegable; debajo el panel muestra el cliente exacto que necesitarán los celulares. Las previews solo sirven para probar novedades: exige que el celular tenga la app Minecraft Preview, no la estable."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Qué tiene cada instancia",
+        "Dónde vive",
+        "Cómo se elige"
+      ],
+      "rows": [
+        [
+          "Versión del servidor (ej. 1.26.66 o 1.21.62)",
+          "su carpeta",
+          "al crearla, desde el catálogo verificado"
+        ],
+        [
+          "Mundo propio (nuevo, sin copiar el de la familia)",
+          "worlds/ dentro de su carpeta",
+          "se genera la primera vez que arranca"
+        ],
+        [
+          "Puertos UDP propios",
+          "server.properties de su carpeta",
+          "el panel asigna 19134/19135 y siguientes libres"
+        ],
+        [
+          "Jugadores autorizados y copias de seguridad",
+          "allowlist y backups del panel",
+          "se gestionan cuando la instancia está activa"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "body": "Solo una instancia está activa a la vez. Cambiar de instancia exige el servidor detenido: detén, pulsa Activar en la otra fila y vuelve a iniciar. La consola, los mundos, los backups y los jugadores que ves en el panel son siempre los de la instancia activa. Para borrar una instancia se elimina su carpeta completa (incluido su mundo): pide confirmación escribiendo su nombre."
+    },
+    {
+      "type": "warning",
+      "title": "Un mundo no puede bajar de versión",
+      "body": "Cada instancia tiene su mundo porque un mundo ya actualizado a una versión nueva no abre en un servidor antiguo. Si vas a tener una instancia vieja para celulares antiguos, deja que su mundo nazca y crezca dentro de ella; no intentes copiar el mundo principal hacia atrás."
+    },
+    {
+      "type": "text",
+      "body": "¿Y qué versión de Minecraft hay que instalar en los celulares? La regla de Bedrock es simple: el cliente debe estar en la MISMA versión de juego que el servidor. Si el servidor es 1.26.66, los celulares necesitan Minecraft 1.26.66; si es 1.21.62, necesitan 1.21.62. El panel muestra esa versión de cliente en cada instancia y en el selector de versiones ('Cliente para los celulares: Minecraft X.Y.Z'), calculada a partir del paquete oficial: bedrock-server-1.26.66.1.zip corresponde al cliente 1.26.66 (el último número es solo el build del servidor)."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Situación del celular",
+        "Qué pasa",
+        "Qué hacer"
+      ],
+      "rows": [
+        [
+          "Cliente con la misma versión estable",
+          "Conexión directa",
+          "Nada"
+        ],
+        [
+          "Cliente más nuevo que el servidor",
+          "'Servidor desactualizado'",
+          "Actualizar el servidor (activa la instancia con versión reciente)"
+        ],
+        [
+          "Cliente más antiguo que el servidor",
+          "El juego pide actualizar",
+          "Actualizar Minecraft desde la tienda"
+        ],
+        [
+          "Celular demasiado viejo para actualizar",
+          "No puede entrar al servidor nuevo",
+          "Conéctalo a una instancia aparte con la versión vieja y su puerto"
+        ]
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Puerto para la instancia vieja",
+      "body": "Los celulares descubren solos el servidor en el puerto 19132 (Jugar → la sala aparece en LAN). Las demás instancias se agregan a mano: Jugar → Servidores → Añadir servidor, con la IP del PC que muestra el panel y el puerto de esa instancia (ej. 19134)."
+    },
+    {
+      "type": "steps",
+      "title": "Receta: instancia para celulares viejos (ej. amigos de tu hijo)",
+      "items": [
+        "Dashboard → Servidores (instancias) → + Nueva instancia.",
+        "Nombre: algo claro como \"Amigos 1.21\". Canal: Estables. Versión: la que los celulares viejos aún tienen instalada (ej. 1.21.62).",
+        "Confirmar: el panel descarga y verifica esa versión, crea servers/amigos-1-21/ con SU PROPIO mundo y le asigna puertos libres (ej. 19134/19135).",
+        "En Minecraft de esos celulares: Jugar → Servidores → Añadir servidor → IP del PC y puerto 19134.",
+        "Cuando terminen de jugar, detén esa instancia y vuelve a activar la Principal (botón Activar en la fila correspondiente)."
+      ],
+      "note": "La versión que elijas debe coincidir EXACTAMENTE con la que muestran esos celulares en Ajustes → Ayuda. Si ya se actualizaron, esta instancia no les sirve: mantén la Principal al día."
+    },
+    {
+      "type": "warning",
+      "title": "Versiones antiguas y tiendas",
+      "body": "Play Store y App Store solo instalan la última versión estable y la actualizan solas: no se puede elegir una versión antigua oficialmente. Por eso las versiones viejas (ej. 1.21.x) solo sirven para celulares que ya las tienen instalados o que no pueden actualizar. Para todos los demás, la jugada correcta es mantener el servidor al día y dejar que las tiendas pongan los celulares en la misma versión."
+    },
+    {
+      "type": "text",
+      "body": "¿Existe un archivo oficial de Mojang con estas equivalencias cliente-servidor? No. Para Bedrock no hay tabla oficial de compatibilidad como la que existe en la edición Java: la equivalencia 1:1 entre versión de servidor y versión de cliente es la regla del protocolo, y el propio paquete del servidor (su número de versión) es la referencia. El panel la muestra calculada y con avisos: si eliges una versión preview, avisa de que solo entran clientes Preview; si eliges una versión antigua, avisa de que las tiendas ya no la ofrecen."
+    }
+  ]
+}

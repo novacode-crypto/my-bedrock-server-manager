@@ -1,0 +1,44 @@
+{
+  "id": "world-manager",
+  "title": "El World Manager",
+  "minutes": 5,
+  "level": "intermedio",
+  "summary": "El World Manager crea, activa, clona y borra mundos con un procedimiento seguro en cada paso.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "Los mundos viven en la carpeta worlds/ del proyecto. El panel los conecta con el servidor de forma automática y segura, así que nunca tienes que mover carpetas a mano."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Abre World Manager: verás la lista de mundos con su miniatura, su tamaño y su estado.",
+        "Para jugar en un mundo, pulsa Activar: el panel hace copia de seguridad, detiene el servidor, cambia el mundo activo y arranca comprobando la salud.",
+        "Para duplicar uno, pulsa Clonar: crea una copia exacta, ideal para el mundo de pruebas del capítulo 26.",
+        "Para eliminar, pulsa Eliminar y confirma; si tienes dudas, haz antes un backup manual.",
+        "Los borradores son mundos creados pero no activados: esperan en la lista hasta que decidas arrancarlos."
+      ]
+    },
+    {
+      "type": "text",
+      "body": "Solo puede haber un mundo activo a la vez. Activar otro no borra nada: el anterior queda guardado en worlds/, listo para volver cuando quieras."
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "No muevas, renombres ni borres carpetas dentro de worlds/ desde el explorador de archivos. El panel y el servidor guardan enlaces internos entre ellos; haz siempre estos cambios desde el panel."
+    },
+    {
+      "type": "text",
+      "body": "Las miniaturas son independientes del mundo: viven en una carpeta aparte y sobreviven incluso a una restauración. Si no hay imagen, el panel genera una automática; y como el servidor no puede hacer capturas de pantalla del mundo, puedes subir una hecha desde el juego."
+    },
+    {
+      "type": "text",
+      "body": "Si un día el panel no muestra un mundo que sabes que existe, no lo busques a mano en las carpetas: vuelve a abrir el panel o reinícialo, porque el inventario de mundos se reconstruye solo."
+    },
+    {
+      "type": "tip",
+      "body": "Nombra los mundos con sentido: Mundo Familiar, Mundo Pruebas, Aventura Vacaciones. Dentro de un año lo agradecerás."
+    }
+  ]
+}

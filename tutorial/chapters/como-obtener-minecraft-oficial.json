@@ -1,0 +1,40 @@
+{
+  "id": "como-obtener-minecraft-oficial",
+  "title": "Cómo obtener Minecraft de fuentes oficiales",
+  "minutes": 4,
+  "level": "basico",
+  "summary": "Guía paso a paso para comprar e instalar Minecraft Bedrock desde las tiendas oficiales de cada plataforma.",
+  "sections": [
+    {
+      "type": "steps",
+      "items": [
+        "En Windows: abre Microsoft Store, busca Minecraft, elige la edición para Windows publicada por Mojang o Microsoft y pulsa Instalar.",
+        "En Android: abre Google Play, busca Minecraft y pulsa Comprar e instalar con la cuenta Google del dispositivo.",
+        "En iPhone o iPad: abre la App Store, busca Minecraft y pulsa Obtener tras confirmar la compra.",
+        "Al abrir el juego por primera vez, inicia sesión con la cuenta Microsoft del jugador.",
+        "Comprueba que la versión que aparece en pantalla es estable, sin beta ni Preview activadas."
+      ]
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "Desconfía de cualquier web que ofrezca Minecraft gratis, archivos apk sueltos, lanzadores parcheados o packs con mods preinstalados. Además del peligro de malware y del riesgo de baneo de Xbox Live, esos clientes no completan la autenticación oficial y los servidores con validación, como el nuestro, no los dejan entrar."
+    },
+    {
+      "type": "text",
+      "body": "El software del servidor también se obtiene de una fuente oficial: la página de Mojang para servidores Bedrock, https://www.minecraft.net/en-us/download/server/bedrock. El instalador de nuestro producto lo descarga automáticamente de ahí, así que no tienes que hacerlo a mano."
+    },
+    {
+      "type": "text",
+      "body": "Fíjate siempre en el autor de la ficha de la tienda: debe ser Mojang Studios o Microsoft. Si el nombre del publicador es otro, es una copia, no el juego oficial."
+    },
+    {
+      "type": "text",
+      "body": "Si el dispositivo ya tenía el juego instalado por otra persona, comprueba que está actualizado y que la sesión activa es la cuenta correcta antes de intentar conectar al servidor."
+    },
+    {
+      "type": "tip",
+      "body": "Si la tienda pide confirmar el método de pago, revisa que la cuenta usada sea la del jugador que va a jugar, porque la licencia queda ligada a esa cuenta Microsoft."
+    }
+  ]
+}

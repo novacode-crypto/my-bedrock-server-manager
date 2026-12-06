@@ -1,0 +1,94 @@
+{
+  "id": "compatibilidad-cliente-servidor",
+  "title": "Compatibilidad entre cliente y servidor",
+  "minutes": 4,
+  "level": "intermedio",
+  "summary": "Cliente y servidor deben usar versiones estables compatibles; tras actualizar el servidor, actualiza los clientes.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "El protocolo de red de Bedrock cambia entre versiones. Cuando cliente y servidor usan la misma versión estable, la conexión es directa. Si el cliente es más nuevo que el servidor, el intento de entrada puede fallar hasta que el servidor se actualice; si es más antiguo, el propio juego avisa de que hay que actualizar."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Situación",
+        "Qué pasa",
+        "Qué hacer"
+      ],
+      "rows": [
+        [
+          "Cliente y servidor en la misma estable",
+          "Conexión normal",
+          "Nada"
+        ],
+        [
+          "Cliente más nuevo que el servidor",
+          "Puede fallar la entrada",
+          "Actualizar el servidor desde el panel"
+        ],
+        [
+          "Cliente más antiguo que el servidor",
+          "El juego pide actualizar",
+          "Actualizar Minecraft desde la tienda del dispositivo"
+        ],
+        [
+          "Cliente en beta o Preview",
+          "Incompatibilidad frecuente",
+          "Volver a la versión estable"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "body": "La equivalencia exacta entre servidor y cliente se lee del paquete oficial: el build del servidor (bedrock-server-X.Y.Z.N.zip) contiene la versión de juego X.Y.Z, que es la que el celular debe tener. La tabla sirve para cualquier versión, no solo estas; el panel la calcula y la muestra siempre que eliges una versión."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Paquete del servidor (zip oficial)",
+        "Versión de juego",
+        "Cliente que necesitan los celulares"
+      ],
+      "rows": [
+        [
+          "bedrock-server-1.26.66.1.zip",
+          "1.26.66",
+          "Minecraft 1.26.66 (estable de la tienda)"
+        ],
+        [
+          "bedrock-server-1.21.62.01.zip",
+          "1.21.62",
+          "Minecraft 1.21.62 (ya no la ofrece la tienda: solo celulares que la conservan)"
+        ],
+        [
+          "bedrock-server-1.27.0.20 (canal preview)",
+          "1.27.0 preview",
+          "Minecraft Preview 1.27.0 (app beta, se actualiza sola)"
+        ],
+        [
+          "Última estable publicada por Mojang",
+          "la más nueva",
+          "la que instalan Play Store / App Store automáticamente"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "body": "Las tiendas oficiales actualizan el cliente automáticamente en cuanto Mojang publica una versión. Por eso, tras actualizar el servidor desde el panel, conviene esperar unos minutos o abrir la tienda de cada dispositivo y comprobar que Minecraft está al día."
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "No mezcles versiones Preview del cliente con servidores estables. Las Preview sirven para probar novedades y cambian constantemente; para una familia, siempre versión estable."
+    },
+    {
+      "type": "text",
+      "body": "Para saber qué versión usa cada cosa, combina lo aprendido en el capítulo 07: mira la versión en la esquina inferior derecha del juego en Windows, en los ajustes del juego en móvil y en la página principal del panel para el servidor. Si las tres coinciden en la misma estable, todo encaja. Si no, decide primero si actualizas el servidor o esperas a que los dispositivos se pongan al día."
+    },
+    {
+      "type": "tip",
+      "body": "El capítulo 28 explica cómo actualizar el servidor con copia de seguridad automática antes de tocar nada."
+    }
+  ]
+}

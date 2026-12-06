@@ -1,0 +1,37 @@
+{
+  "id": "que-es-un-servidor",
+  "title": "¿Qué es un servidor?",
+  "minutes": 2,
+  "level": "basico",
+  "summary": "Un servidor es el ordenador de casa que guarda el mundo y lo mantiene vivo para que todos los jugadores entren a él.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "Imagina el mundo de Minecraft como un cuaderno compartido. Si cada jugador tiene su propio cuaderno, nadie puede construir junto a los demás. Un servidor es un único cuaderno que vive en un ordenador de la casa: todos escriben y leen en el mismo libro a la vez, y el cuaderno sigue existiendo aunque apaguen sus dispositivos al salir."
+    },
+    {
+      "type": "text",
+      "body": "Un servidor dedicado es un programa que solo sirve para alojar el mundo, sin gráficos ni ventanas de juego. Nosotros usamos el Bedrock Dedicated Server, el software oficial y gratuito publicado por Mojang, instalado en un PC con Windows."
+    },
+    {
+      "type": "text",
+      "body": "Sobre ese servidor, el producto añade un panel web: una página que abres en el navegador en http://192.168.x.x:8788 para crear mundos, invitar jugadores y hacer copias de seguridad sin escribir comandos."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Un PC de casa hace de servidor y debe estar encendido mientras se juega.",
+        "El resto de dispositivos se conecta a ese PC a través de la Wi-Fi doméstica.",
+        "Cuando el último jugador se va, puedes apagar el servidor con total tranquilidad."
+      ]
+    },
+    {
+      "type": "text",
+      "body": "La diferencia entre jugar en un mundo local y jugar en un servidor es importante: en un mundo local, el dispositivo del anfitrión tiene que estar encendido y conectado para que los demás jueguen, y si el anfitrión se va, el mundo se cierra para todos. Con un servidor dedicado, el mundo está disponible mientras el PC esté encendido, sin depender del dispositivo de nadie."
+    },
+    {
+      "type": "tip",
+      "body": "El PC servidor no necesita pantalla ni teclado todo el tiempo: se administra desde el navegador de cualquier otro dispositivo de la casa."
+    }
+  ]
+}

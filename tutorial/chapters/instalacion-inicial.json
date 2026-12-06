@@ -1,0 +1,38 @@
+{
+  "id": "instalacion-inicial",
+  "title": "Instalación inicial paso a paso",
+  "minutes": 5,
+  "level": "intermedio",
+  "summary": "Instala el producto con install.bat: plan, confirmación, descarga oficial, reglas de firewall y creación del SuperAdmin.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "La instalación la hace un solo archivo: install.bat, en la carpeta del proyecto. No hay que copiar archivos a mano ni escribir comandos raros. Necesitas Windows 10 o superior de 64 bits y, como referencia, 4 GB de RAM libres recomendados."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Haz doble clic en install.bat. El instalador muestra primero el plan completo de lo que va a hacer y pide confirmación.",
+        "Lee el plan: valida Windows y Node.js 18 LTS (si falta, descarga el instalador oficial desde nodejs.org), y anuncia la descarga del zip oficial del servidor desde minecraft.net con verificación de integridad y del archivo bedrock_server.exe.",
+        "Confirma y espera: verás el progreso de la descarga y de la instalación del Bedrock Dedicated Server.",
+        "El instalador crea dos reglas en el Firewall de Windows: Minecraft Bedrock BDS (UDP-In) para el puerto 19132 y Panel Bedrock Server Manager (TCP-In) para el 8788.",
+        "Al terminar, abre el panel en http://localhost:8788 desde el propio PC servidor.",
+        "En el primer arranque aparece la pantalla Crear SuperAdmin: elige un nombre y una contraseña fuerte. Solo se acepta desde el PC servidor.",
+        "Desde otros dispositivos, entra en http://192.168.x.x:8788 y confirma que el panel responde."
+      ]
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "La creación del SuperAdmin solo se permite desde el propio PC servidor (localhost). Es una medida de seguridad: nadie de la red puede crear la cuenta principal antes que el dueño del equipo."
+    },
+    {
+      "type": "text",
+      "body": "Los archivos .bat de la carpeta (start-all.bat, stop-all.bat, status.bat, open-panel.bat, entre otros) son atajos para arrancar, parar y comprobar todo sin entrar al panel."
+    },
+    {
+      "type": "tip",
+      "body": "Tras la instalación, el producto funciona sin Internet: solo la instalación inicial, las actualizaciones y la consulta de versión usan la red."
+    }
+  ]
+}

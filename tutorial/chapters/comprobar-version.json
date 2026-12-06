@@ -1,0 +1,39 @@
+{
+  "id": "comprobar-version",
+  "title": "Cómo comprobar tu versión de Minecraft",
+  "minutes": 3,
+  "level": "basico",
+  "summary": "Aprende a ver la versión del juego en cada dispositivo y la versión del servidor desde el panel.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "La versión es el número que identifica cada edición del juego, como 1.26.66.1. Cliente y servidor deben hablar la misma versión estable para entenderse sin errores de conexión."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "En Windows: abre Minecraft y mira la esquina inferior derecha de la pantalla principal; ahí aparece el número de versión.",
+        "En móvil y consola: abre el juego, entra en Ajustes y busca la sección de información del juego, donde se lista la versión.",
+        "En el servidor: abre el panel en http://192.168.x.x:8788; la página principal muestra la versión del Bedrock Dedicated Server instalado.",
+        "Para saber cuál es la última versión estable oficial, visita https://www.minecraft.net/en-us/download/server/bedrock."
+      ]
+    },
+    {
+      "type": "text",
+      "body": "Como referencia, la versión estable oficial del servidor verificada en diciembre de 2026 es la 1.26.66.1. Las versiones Preview, como la 1.26.70.26, son de pruebas y no se recomiendan para un servidor familiar."
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "Si el juego muestra que hay una beta o Preview activada, desactívala desde la tienda o el gestor de versiones antes de conectar: un cliente de pruebas puede no poder entrar a un servidor estable."
+    },
+    {
+      "type": "text",
+      "body": "Acostúmbrate a mirar la versión de vez en cuando, sobre todo si alguien de casa dice que no puede entrar. En la mayoría de los casos la explicación es sencilla: el juego de un dispositivo se actualizó antes que el servidor, o al revés. Con el número de versión delante, la conversación deja de ser un misterio y se convierte en una tarea clara: actualizar lo que falta."
+    },
+    {
+      "type": "tip",
+      "body": "Las tiendas actualizan Minecraft solas normalmente; aun así, mira la versión después de cada actualización grande del servidor."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "superadmin",
+  "title": "El rol SuperAdmin",
+  "minutes": 4,
+  "level": "intermedio",
+  "summary": "El SuperAdmin es la cuenta principal del panel: lo controla todo y solo se crea desde el PC servidor.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "El SuperAdmin es la cuenta de máximo nivel del panel. Se crea en el primer arranque, en la pantalla Crear SuperAdmin, y solo se acepta desde el propio PC servidor (localhost), para que la cuenta principal la abra el dueño del equipo."
+    },
+    {
+      "type": "text",
+      "body": "Con esta cuenta se hace todo lo sensible: crear y borrar mundos, restaurar backups, actualizar el servidor, importar contenido, gestionar usuarios y roles y revisar la auditoría completa de lo que pasa en el panel."
+    },
+    {
+      "type": "table",
+      "head": ["Puede hacer", "Ejemplo"],
+      "rows": [
+        ["Todo en mundos", "Crear, activar, clonar o eliminar mundos"],
+        ["Todo en seguridad", "Crear cuentas MiniAdmin y fijar sus permisos"],
+        ["Todo en mantenimiento", "Actualizar el servidor y restaurar backups"],
+        ["Auditoría", "Revisar quién hizo cada cambio, registrado en data/audit"]
+      ]
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "No compartas la contraseña del SuperAdmin con los niños. Crea cuentas MiniAdmin para ellos con permisos limitados; el capítulo 16 te enseña cómo hacerlo."
+    },
+    {
+      "type": "text",
+      "body": "La contraseña se guarda cifrada con scrypt y las sesiones del panel usan cookies protegidas y token anti-CSRF, así que nadie puede suplantar la cuenta desde otro equipo de la red."
+    },
+    {
+      "type": "text",
+      "body": "El SuperAdmin también decide el reparto de responsabilidades en casa: quién puede actualizar, quién puede restaurar, quién puede tocar el contenido. Piénsalo como la llave maestra de la casa digital: funciona para todo, así que se guarda con cuidado, se usa pocas veces y el resto del día a día se delega en cuentas MiniAdmin."
+    },
+    {
+      "type": "tip",
+      "body": "Anota la contraseña del SuperAdmin en un sitio seguro del mundo físico, como el cuaderno de un adulto, y no en un post-it pegado al monitor."
+    }
+  ]
+}

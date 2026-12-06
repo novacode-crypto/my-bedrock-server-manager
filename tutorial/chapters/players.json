@@ -1,0 +1,43 @@
+{
+  "id": "players",
+  "title": "Jugadores: online, expulsar y bloquear",
+  "minutes": 4,
+  "level": "intermedio",
+  "summary": "Ve quién está conectado, expulsa a alguien en caliente y bloquea a quien no respete las normas de la casa.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "La sección de jugadores del panel muestra en vivo quién está dentro: nombre, gamertag y tiempo de sesión. Desde ahí se actúa sin escribir comandos."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Abre Jugadores en el panel para ver los conectados en este momento.",
+        "Si alguien molesta, pulsa Expulsar: sale del mundo al instante, pero puede volver a entrar.",
+        "Si el comportamiento se repite, pulsa Bloquear: el panel lo saca al intentar reconectar y lo deja fuera de la allowlist.",
+        "Confirma la acción cuando el panel lo pida y explica después la decisión al jugador."
+      ]
+    },
+    {
+      "type": "text",
+      "body": "Bloquear funciona aunque Bedrock no traiga lista de baneos propia: el panel la implementa. Un jugador bloqueado queda fuera de la lista de invitados y es expulsado automáticamente cada vez que lo intenta de nuevo."
+    },
+    {
+      "type": "warning",
+      "title": "Ojo",
+      "body": "Antes de bloquear a un amigo de la familia, habla con los adultos de casa. El bloqueo es reversible, basta con reañadirlo a la allowlist, pero es mejor usarlo de acuerdo entre todos."
+    },
+    {
+      "type": "text",
+      "body": "Todas estas acciones quedan registradas en el archivo de auditoría diario en data/audit, con usuario, hora y acción, así que siempre se puede revisar quién hizo qué."
+    },
+    {
+      "type": "text",
+      "body": "La vista de conectados es también una buena herramienta para la convivencia: los niños pueden ver cuántos amigos hay dentro y los padres pueden comprobar que no hay desconocidos. Como la allowlist controla la entrada, cualquier nombre raro en la lista de conectados es señal clara de que hay que revisar la lista de invitados."
+    },
+    {
+      "type": "tip",
+      "body": "Enseña a los niños la diferencia: expulsar es un tiempo para pensar; bloquear es una decisión de los adultos."
+    }
+  ]
+}

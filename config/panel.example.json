@@ -1,0 +1,19 @@
+{
+  "_comentario": "Plantilla de configuracion del panel. El instalador la copia a panel.json; edita panel.json (no esta plantilla) y reinicia el panel.",
+  "panel": { "host": "0.0.0.0", "port": 8788 },
+  "backup": { "keepPerWorld": 10, "protectLabels": ["Before Update", "Recovery"] },
+  "autoRecovery": { "enabled": true, "maxAttempts": 3, "backoffSeconds": 30 },
+  "autostart": { "server": false, "panel": false },
+  "security": { "sessionTtlMinutes": 240, "loginLimiterMax": 8, "apiLimiterMax": 240, "commandLimiterMax": 20 },
+  "approvedCommands": [
+    { "pattern": "^list$", "description": "Listar jugadores conectados" },
+    { "pattern": "^say .+$", "description": "Enviar mensaje a todos los jugadores" },
+    { "pattern": "^time set (day|night|noon|midnight)$", "description": "Cambiar la hora del mundo" },
+    { "pattern": "^weather (clear|rain|thunder)$", "description": "Cambiar el clima" },
+    { "pattern": "^difficulty (peaceful|easy|normal|hard)$", "description": "Cambiar dificultad" },
+    { "pattern": "^kick [A-Za-z0-9_ ]+.*$", "description": "Expulsar jugador" },
+    { "pattern": "^gamerule (keepinventory|dodaylightcycle|domobspawning|pvp) (true|false)$", "description": "Cambiar reglas del mundo" }
+  ],
+  "approvedContentIds": [],
+  "lowDiskWarnGB": 2
+}

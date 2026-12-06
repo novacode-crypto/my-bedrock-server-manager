@@ -1,0 +1,32 @@
+{
+  "id": "descargar-server",
+  "title": "Descargar servidor: elegir versión",
+  "minutes": 4,
+  "level": "avanzado",
+  "summary": "Instala cualquier versión oficial del servidor (estable o preview) desde la sección Descargar servidor: catálogo en espejos verificados, descarga desde minecraft.net y verificación SHA-256.",
+  "sections": [
+    {
+      "type": "text",
+      "body": "Normalmente querrás la última versión estable, que el instalador y el actualizador traen solos. Pero a veces conviene una versión concreta: repetir la versión que tenía un mundo guardado, probar una preview antes de que salga, o volver atrás tras una actualización. Para eso está la sección Descargar servidor, que solo ve el SuperAdmin."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Abre la sección Descargar servidor del panel (menú Servidor).",
+        "Elige la pestaña Estables o Previews (beta). El panel consulta el catálogo de versiones en espejos verificados (GitHub y su espejo jsDelivr) y, si no hay conexión, muestra el catálogo guardado en caché avisándote.",
+        "Abre el selector, busca la versión por número (por ejemplo 1.21.62) y selecciónala. Verás un punto si es la más reciente y otra marca si ya está instalada.",
+        "Revisa la ficha: tamaño real del paquete comprobado en minecraft.net, URL oficial y huella SHA-256.",
+        "Pulsa Instalar esta versión y escribe INSTALAR para confirmar. Verás el progreso en vivo: descarga, verificación SHA-256 y extracción.",
+        "Si ya tenías un servidor, el panel crea antes un backup Before Update y conserva mundos, server.properties y permissions.json. Si es la primera instalación, deja el servidor listo en la carpeta server/ y tú decides cuándo encenderlo."
+      ]
+    },
+    {
+      "type": "text",
+      "body": "Seguridad: la descarga se hace siempre desde el servidor oficial de minecraft.net (nunca desde webs de terceros) y el panel compara la huella SHA-256 del paquete con la publicada por el índice verificado. Si no coincide, el paquete se descarta y no se instala nada. Si la descarga se interrumpe, al reintentar se reutiliza el zip ya descargado cuando su huella coincide, sin gastar de nuevo la descarga."
+    },
+    {
+      "type": "text",
+      "body": "La descarga está preparada para conexiones lentas o inestables: usa 3 conexiones en paralelo con el servidor oficial y muestra la velocidad en vivo. Si la conexión se corta o se estanca, el panel reintenta solo y REANUDA desde lo ya bajado (no empieza de cero); lo descargado queda guardado entre intentos. Si minecraft.net sirve muy lento en tu país, el mismo mensaje te recuerda la alternativa: descargar el zip a mano desde el enlace mostrado y usar el modo sin conexión (subir zip manual)."
+    }
+  ]
+}
